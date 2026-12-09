@@ -10,7 +10,7 @@
         "@iobroker/json-config": "^9.1.2",
         "@module-federation/vite": "^1.23.7",
         "@mui/icons-material": "^9.5.0",
-        "@mui/material": "^9.5.0",
+        "@mui/material": "^9.6.0",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^5.2.0",
