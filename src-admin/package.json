@@ -36,6 +36,6 @@
         "not op_mini all"
     ],
     "devDependencies": {
-        "@types/leaflet": "^1.9.22"
+        "@types/leaflet": "^1.9.23"
     }
 }
